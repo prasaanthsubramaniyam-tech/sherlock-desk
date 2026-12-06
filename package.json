@@ -1,0 +1,13 @@
+{
+  "name": "sherlock-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "node server.mjs",
+    "test": "node --test workflow.test.mjs"
+  }
+}
