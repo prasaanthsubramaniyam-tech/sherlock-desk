@@ -1,0 +1,56 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:10.000
+Meet Sherlock Desk, powered by EvidenceIQ AI. This working prototype
+helps investigators explore a synthetic supplier payment case in one
+connected workspace.
+
+2
+00:00:10.000 --> 00:00:20.000
+Compare the invoice with the payment. The invoice records one hundred
+twenty five thousand rupees. The payment records one hundred fifty two
+thousand. The difference needs review.
+
+3
+00:00:20.000 --> 00:00:30.000
+Every observation points to evidence. Open the cited invoice to
+inspect its exact text, source identifier, location and content hash
+before accepting a finding.
+
+4
+00:00:30.000 --> 00:00:40.000
+The relationship view connects the employee, supplier, invoice and
+payment. These curated sample associations link back to supporting
+records. They do not establish wrongdoing.
+
+5
+00:00:40.000 --> 00:00:50.000
+The timeline puts communications and records in chronological order.
+Investigators can open each source and reconstruct what happened
+before and after the payment.
+
+6
+00:00:50.000 --> 00:01:00.000
+To follow up, prepare a review task. The application displays the
+case, sources, assignee and priority. Nothing is written until the
+investigator explicitly confirms.
+
+7
+00:01:00.000 --> 00:01:10.000
+After confirmation, the backend saves a real review task and returns
+its reference. The task remains available after reloading, rather than
+disappearing with the conversation.
+
+8
+00:01:10.000 --> 00:01:20.000
+An audit record captures the committed task, confirmation and
+supporting evidence identifiers. Tests also cover cancellation,
+expiry, duplicate retries and isolation between demonstration
+sessions.
+
+9
+00:01:20.000 --> 00:01:30.000
+Sample mode needs no key. Connect your own Gemini key for model
+answers and native Live audio. Those paths still require key based
+validation. Try Sherlock Desk today.

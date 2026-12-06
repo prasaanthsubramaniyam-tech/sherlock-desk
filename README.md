@@ -65,3 +65,12 @@ https://sherlock-desk-evidenceiq-demo.nicebow16384.chatgpt.site
 Gemini key connection is optional. Sample mode does not use AI.
 
 The development version supports Cloudflare Worker + D1 hosting. The repository root runs the identical request handler locally with Node + SQLite.
+
+## Submission deliverables
+
+- [90-second narrated demo](https://sherlock-desk-evidenceiq-demo.nicebow16384.chatgpt.site/demo)
+- [Final prototype PDF](Sherlock_Desk_Final_Prototype.pdf)
+- [Prototype brief and build journey](Sherlock_Desk_Submission.md)
+- [Structured development source](Sherlock_Desk_Source.zip)
+
+The video uses actual hosted prototype captures and English narration. It demonstrates sample mode and does not represent Gemini native audio as live-tested.
